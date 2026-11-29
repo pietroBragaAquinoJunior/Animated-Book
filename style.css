@@ -11,7 +11,7 @@
     transform-style: preserve-3d;
     perspective-origin: center;
     position: relative;
-    background-image: url('madeira.png');
+    background-image: url('./images/madeira.png');
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -44,7 +44,7 @@
     width: 100%;
     position: absolute;
     z-index: 3;
-    background-image: url('capa.png');
+    background-image: url('./images/capa.png');
     background-size: cover;
     background-position: center;
     backface-visibility: hidden;
@@ -108,7 +108,7 @@
     width: 100%;
     position: absolute;
     z-index: 2;
-    background-image:url('capa.png');
+    background-image:url('./images/capa.png');
     background-size: cover;
     background-position: center;
     transform: rotateY(180deg);
@@ -149,17 +149,38 @@
 }
 
 .folha .costa{
-    padding: 40px;
+    /* padding: 40px;
     display: flex;
     justify-content: center;
     align-items: center;
-    border-radius: 15px;
+    border-radius: 15px; */
     height: 100%;
     width: 100%;
     position: absolute;
     z-index: 2;
     background:white;
-    transform: rotateY(180deg);
+    /* transform: rotateY(180deg); */
+}
+
+.folha.virada .frente{
+    z-index: 2;
+}
+.folha.virada .costa{
+    z-index: 3;
+}
+
+.capa1.virada .frente{
+    z-index: 2;
+}
+.capa1.virada .costa{
+    z-index: 3;
+}
+
+.capa2.virada .frente{
+    z-index: 2;
+}
+.capa2.virada .costa{
+    z-index: 3;
 }
 
 .tituloLivro{
@@ -177,3 +198,4 @@
     margin-top: 20px;
     font-weight: bold;
 }
+
