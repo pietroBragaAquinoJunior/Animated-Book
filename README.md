@@ -4,7 +4,7 @@
 
 This project was very fun to create. It started with a simple idea, a magic book. At that time, I felt that I had the necessary skills to create something like this.
 
-I used these tecnologies: HTML5, CSS3, Javascript, GSAP.
+I used these tecnologies: **HTML5, CSS3, Javascript, GSAP.**
 
 Simple and clean.
 
